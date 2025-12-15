@@ -179,13 +179,16 @@ void loop() {
 
 This repository includes several complete examples:
 
-- **`simple_telemetry/`** - Basic telemetry reading
-- **`motor_control/`** - Interactive motor control via serial
+- **`motor_melody/`** - Musical tones based on motor duty cycle
+- **`display_motor_speed/`** - Display motor speed on screen
+- **`motor_control_with_buttons/`** - Control motor using physical buttons
+- **`motor_control_with_keyboard/`** - Control motor via serial keyboard
+- **`rpm_alarm_basic/`** - RPM-based alarm system
+- **`telemetry_basic/`** - Basic telemetry reading
 - **`command_test/`** - Comprehensive command testing
-- **`command_test_simple/`** - Simple command verification
 - **`example_student_code/`** - Advanced interactive demo
 
-Each example is a complete Arduino sketch that you can open directly in Arduino IDE.
+Each example is a complete Arduino sketch that you can open directly in Arduino IDE. See individual example READMEs for specific instructions.
 
 ## ⚠️ Important Notes
 
@@ -232,6 +235,22 @@ if (vesc.isConnected()) {
 1. Ensure `mcp_can` library is installed
 2. Check ESP32 board package version
 3. Verify file paths are correct
+
+### Missing Header File Errors (`_defs.h` or `motor_math.h`)
+If you see an error like:
+```
+fatal error: _defs.h: No such file or directory
+```
+or
+```
+fatal error: motor_math.h: No such file or directory
+```
+
+**Solution:**
+1. Delete your local example folder
+2. Download a fresh copy from the repository
+3. Verify you only have the correct files (check the example's README)
+4. The examples are self-contained and should not reference external header files
 
 ## 📜 License
 
